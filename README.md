@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on Data Science, Machine Learning, and Python-based projects<br><br>👯 I’m looking to collaborate on Data Science, Machine Learning, AI, and Web Development projects<br><br>🤝 I’m looking for help with Advanced Machine Learning, Deep Learning, and real-world Data Science projects<br><br>🌱 I’m currently learning Machine Learning, Deep Learning, Data Analysis, and advanced Python<br><br>💬 Ask me about Python, C++, C#, SQL, Data Science, Machine Learning, ASP.NET Core, and Web Development<br><br>⚡ Fun fact: I enjoy turning real-world problems into data-driven solutions and continuously learning new technologies
+🔭 I’m currently working on Data Science, Machine Learning, and Python-based projects<br><br>👯 I’m looking to collaborate on Data Science, Machine Learning, AI, and Web Development projects<br><br>🤝 I’m looking for help with Advanced Machine Learning, Deep Learning, and real-world Data Science projects<br><br>🌱 I’m currently learning Machine Learning, Deep Learning, Data Analysis, and advanced Python<br><br>💬 Ask me about Python, C++, C#, SQL, Data Science, Machine Learning, ASP.NET Core, and Web Development<br><br>⚡ Fun fact: I enjoy turning real-world problems into data-driven solutions and continuously learning new technologies<br><br>💡 I’m interested in turning data into clear, useful insights
 
 
 
